@@ -1,5 +1,5 @@
 DROP YOUR REAL PHOTOS HERE (JPG, ~1600px wide, under 250KB each - compress at squoosh.app)
-The site already references these exact file names. Until a file exists, a clean branded panel shows instead.
+The site already references these exact file names. Until a file exists, an animated gold line-art panel shows instead; adding the file swaps it in automatically.
 
 tania.jpg                  4:5 portrait  - professional headshot of Tania (used on Home + About)
 why-us.jpg                 4:5 portrait  - real office / business meeting photo
