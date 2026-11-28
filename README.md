@@ -33,11 +33,5 @@ See `assets/photos/README.txt` for the exact file names and shot list. Use real 
 - The LegitScript non-affiliation disclaimer and the Disclaimers & Privacy page (have counsel review)
 - Approved testimonials (none are shown; do not add unapproved quotes)
 
-## Design system (v2)
-- Fonts are **self-hosted** in `assets/fonts/` (Bodoni Moda + Instrument Sans, SIL Open Font License). No Google Fonts request, so the site stays fast and private.
-- Colours and gold gradient are CSS variables at the top of `assets/style.css` (`--navy`, `--deep`, `--sky`, `--g1/g2/g3`). Change them there.
-- Motion: intro curtain (home, once per session), word-by-word headline reveal, animated bank-routing graphic, gold marquee, cursor spotlight on service cards, scroll-linked process timeline, magnetic buttons. All of it switches off automatically for visitors who set "reduce motion".
-- Photo slots show an animated gold line-art panel until you add the real photo with the file name listed in `assets/photos/README.txt`; the photo then replaces the panel automatically.
-
 ## Structure
 index, about, services, peptide-merchants, partners, faq, contact, legal, 404 .html - `assets/` (css, js, logos, photos) - `api/inquiry.js` - `vercel.json`
