@@ -23,7 +23,7 @@ Register the domain under Tania's own GoDaddy account so she owns it.
 Email, phone, booking link (Calendly etc.), hours, service area, social links. Empty values hide automatically.
 
 ## Photos - `assets/photos/`
-See `assets/photos/README.txt` for the exact file names and shot list. Use real photos only.
+V4 includes six original, lightweight editorial SVG illustrations in `assets/visuals/` (hero and five service visuals). They are illustrations, not stock photos. The founder uses an experience panel until an approved real headshot is supplied. See `assets/photos/README.txt` for future photo suggestions.
 
 ## Confirm with Tania before launch
 - Services list and whether to show any pricing (currently "custom, quoted after review")
@@ -35,3 +35,6 @@ See `assets/photos/README.txt` for the exact file names and shot list. Use real 
 
 ## Structure
 index, about, services, peptide-merchants, partners, faq, contact, legal, 404 .html - `assets/` (css, js, logos, photos) - `api/inquiry.js` - `vercel.json`
+
+## V4 update
+Client revisions: warmer imagery; five separate services; Business Consulting; community impact; reordered navigation. Existing domain, form API and configuration remain unchanged. Deploy into the existing Vercel project.
