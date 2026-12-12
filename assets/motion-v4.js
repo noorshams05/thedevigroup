@@ -17,10 +17,11 @@
     var k = el.getAttribute('data-site'), v = S[k];
     if (!v) { el.hidden = true; return; }
     if (k === 'email') { el.href = 'mailto:' + v; el.textContent = v; }
-    else if (k === 'phone') { el.href = 'tel:' + v.replace(/[^\d+]/g, ''); el.textContent = v; }
+    else if (k === 'phone') { var digits = v.replace(/[^\d+]/g, ''); el.href = 'tel:' + (digits.length === 10 ? '+1' + digits : digits); el.textContent = v; }
     else if (k === 'hours' || k === 'serviceArea') { el.textContent = v; }
     else { el.href = v; el.target = '_blank'; el.rel = 'noopener'; }
   });
+  $$('[data-site-sms]').forEach(function (a) { if (S.phone) { var digits = S.phone.replace(/[^\d+]/g, ''); a.href = 'sms:' + (digits.length === 10 ? '+1' + digits : digits); } else { a.hidden = true; } });
   $$('.contact-list li').forEach(function (li) {
     if (li.querySelector('[hidden]') && !li.querySelector(':not([hidden]):not(small)')) li.hidden = true;
   });

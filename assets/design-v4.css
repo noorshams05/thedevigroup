@@ -258,3 +258,13 @@ body{font-size:16px;line-height:1.65} .container{width:min(var(--max),100% - 96p
 @media(max-width:960px){.home-services .service-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.service-gallery .service-tile,.service-gallery .service-tile:nth-child(n+4){grid-column:span 1;display:flex}.service-gallery .service-tile:nth-child(n+4) .service-thumb{aspect-ratio:10/7;min-height:0}.service-detail{padding:60px 0}.service-art{--ar:10/7!important;aspect-ratio:10/7}.founder-portrait-placeholder{min-height:300px}}
 @media(max-width:600px){.home-services .service-gallery{grid-template-columns:1fr;gap:20px;margin-top:28px}.service-tile-copy{padding:22px}.service-detail{padding:48px 0}.service-detail .split{gap:28px}.service-gallery .service-tile:nth-child(n+4){grid-column:span 1}.hero-art>img{object-position:center 37%}}
 @media(prefers-reduced-motion:reduce){.motion-ready .service-tile.reveal,.service-thumb img,.service-art img{transition:none}.motion-ready .hero-art.in .art-label{animation:none}.service-gallery .service-tile:hover img,.service-art:hover img{transform:none}}
+
+/* V5.1: contact bar and program partner profile; no changes to existing hero or navigation. */
+.contact-bar{background:var(--navy);color:#fff;font-size:.79rem;line-height:1.4;letter-spacing:.01em}
+.contact-bar-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:34px;padding-block:6px}
+.contact-bar-links{display:flex;gap:10px;align-items:center;white-space:nowrap;margin-left:auto}
+.contact-bar a{color:#fff;text-decoration:none;font-weight:600}.contact-bar a:hover,.contact-bar a:focus-visible{text-decoration:underline}
+.partner-portrait{display:block;width:100%;max-width:420px;height:auto;margin-inline:auto;border:1px solid var(--line2)}
+.program-partner .split{align-items:center}.program-partner h3{font-size:1.35rem;line-height:1.35;color:var(--muted)}
+html{scroll-padding-top:142px}
+@media(max-width:960px){nav ul{top:100%}.contact-bar-inner{justify-content:center}.contact-bar-links{margin-left:0}.contact-bar-area{display:none}.program-partner .split{gap:28px}}
