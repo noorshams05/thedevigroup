@@ -5,7 +5,7 @@
 ------------------------------------------------------------------- */
 window.SITE = {
   email: '',          // public contact email, e.g. 'hello@thedevigroup.com'
-  phone: '',          // e.g. '(555) 123-4567'
+  phone: '(424) 200-4672',          // e.g. '(555) 123-4567'
   bookingUrl: '',     // Calendly / Cal.com / Google Calendar booking link
   hours: '',   // Tania to confirm
   serviceArea: '',   // Tania to confirm
